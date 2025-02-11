@@ -28,3 +28,11 @@ The Teensy can read the voltage on this pin and determine the voltage of the bat
 The heater here is used to warm either the battery or the servo depending on what we decide. The MOSFET here acts as an electrically controlled switch. For our purposes they can be thought of as conducting (closed) when a positive voltage above a certain threshold is applied, and off (not conducting) otherwise.
 
 It needs to be between the load (heater) and ground here due to how the device works. In this case the control voltage at the gate (pin 1) needs to be above the voltage at the source (pin3). Going much further in-depth is not really relevant for now.
+
+# GPS
+
+# Nichrome Hot Wire
+
+# Power
+
+# Miscellaneous
