@@ -78,4 +78,6 @@ There is also the TI Webench tool which essentially does most of the design work
 
 The reason that we do power conversion like this is because if we just plugged our battery into the Teensy it would break! While there are other ways of converting a voltage to a lower voltage (a variable resistor), this method results in over 90% efficiency most of the time. Since this is a battery operated payload that's also weight constrained (the battery is the heaviest thing for electronics usually), the higher our power efficiency the smaller battery we can use overall.
 
+There are some points to be made about the layout of this schematic section which is well explained here: https://www.ti.com/lit/an/slyt614/slyt614.pdf?ts=1739352937843&ref_url=https%253A%252F%252Fwww.google.com%252F
+
 # Miscellaneous
