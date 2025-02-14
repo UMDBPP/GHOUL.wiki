@@ -81,3 +81,21 @@ The reason that we do power conversion like this is because if we just plugged o
 There are some points to be made about the layout of this schematic section which is well explained here: https://www.ti.com/lit/an/slyt614/slyt614.pdf?ts=1739352937843&ref_url=https%253A%252F%252Fwww.google.com%252F
 
 # Miscellaneous
+
+## P/T Sensor
+
+Not too much to say here, this is a pressure/temperature sensor that provides great precision over the expected range of values during a flight (it's actually rated down to the pressure at 100k ft!). It communicates with the Teensy over I2C (pronounced "I two see" or "I squared see") which is a common data bus. Note here that two 10k pull-up resistors are on the I2C data and clock lines. **For a given I2C bus used there should only be one set of pull-up resistors.**
+
+![image](https://github.com/user-attachments/assets/8b474405-eaf0-4a6a-bc78-7ed94a0725e3)
+
+## Temperature Probe
+
+This probe is attached to either the servo or the battery (usually the batter I think) to enable temperature control in conjunction with the heater. It communicates using a one wire protocol that is very common for these types of probes.
+
+![image](https://github.com/user-attachments/assets/6e291279-c46f-4fe4-a5fa-c81898de3a05)
+
+## Xbee
+
+The Xbee is the radio used to communicate with Command and allows Command to rely information to GHOUL (things like vent and cut commands). The data in and data out lines are essentially just UART and plenty of libraries exist already to allow communication.
+
+![image](https://github.com/user-attachments/assets/6abf3c91-949a-472f-81ba-43747e3cad05)
